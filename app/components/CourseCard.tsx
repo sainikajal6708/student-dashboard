@@ -18,7 +18,7 @@ export default function CourseCard({ course, index }: { course: Course; index: n
       whileHover={{ scale: 1.02 }}
       className="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-blue-500"
     >
-      <h2 className="text-xl font-semibold mb-4">{course.title}</h2>
+      <h2 className="text-xl font-semibold mb-4 break-words"></h2>
       <div className="w-full bg-gray-700 rounded-full h-2">
         <motion.div
           initial={{ width: 0 }}
